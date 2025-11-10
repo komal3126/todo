@@ -1,0 +1,20 @@
+{
+  "name": "modern-todo-app",
+  "version": "1.0.0",
+  "description": "A simple modern-looking to-do list application.",
+  "main": "src/js/app.js",
+  "scripts": {
+    "start": "live-server src"
+  },
+  "keywords": [
+    "todo",
+    "list",
+    "application"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
